@@ -1,0 +1,151 @@
+body.cuerpo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    background: radial-gradient(800px 600px at 20% 30%, rgba(150,60,100,0.15), transparent),
+                radial-gradient(600px 400px at 80% 70%, rgba(90,40,65,0.1), transparent),
+                linear-gradient(180deg, #120608 0%, #1f1215 50%, #2d151d 100%);
+    position: relative;
+}
+
+.btn-inicio{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, rgba(150,60,100,0.9), rgba(90,40,65,0.9));
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 1px solid rgba(200,90,140,0.4);
+    box-shadow: 0 2px 8px rgba(150,60,100,0.45);
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+form{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    background: linear-gradient(180deg, rgba(110,40,75,0.96), rgba(50,18,30,0.96));
+    padding: 28px 34px;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(150,60,100,0.35), 0 0 20px rgba(0,0,0,0.5) inset;
+    text-align: center;
+    border: 1px solid rgba(200,90,140,0.35);
+    position: relative;
+    overflow: visible;
+}
+
+header{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    color: whitesmoke;
+
+}
+
+.Campo{
+    padding: 6px 9px;
+    border: none;
+    border-bottom: 1px solid white;
+    border-left: 1px solid white;
+    border-radius: 5px;
+    background: transparent;
+    margin: 5px;
+    color: whitesmoke;
+
+}
+
+p{
+    color: white;
+
+}
+footer{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: rgba(0,0,0,0.3);
+    color: white;
+    padding: 10px;
+}
+
+
+
+.btn_form{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 16px;
+    margin-top: 20px;
+    background: linear-gradient(180deg, rgba(80,30,50,0.45), rgba(50,18,30,0.35));
+    border-radius: 10px;
+    border: 1px solid rgba(200,90,140,0.25);
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.25);
+}
+
+input[type="submit"]{
+    margin: 0 auto;
+    background-color: transparent;
+    color: whitesmoke;
+}
+
+.btn_form input[type="submit"]{
+    padding: 10px 18px;
+    background: linear-gradient(135deg, rgba(170,70,115,0.95), rgba(110,45,75,0.95));
+    color: #fff;
+    border: 1px solid rgba(210,100,150,0.5);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(150,60,100,0.45), inset 0 1px 0 rgba(255,255,255,0.12);
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.btn_form input[type="submit"]:hover{
+    background: linear-gradient(135deg, rgba(185,85,130,0.98), rgba(125,55,90,0.98));
+    box-shadow: 0 4px 12px rgba(150,60,100,0.6);
+}
+
+.btn_form input[type="submit"]:active{
+    transform: translateY(1px);
+}
+
+.btn-inicio:hover{
+    background: linear-gradient(135deg, rgba(170,80,120,0.95), rgba(110,55,85,0.95));
+    box-shadow: 0 4px 12px rgba(150,60,100,0.6);
+    transform: translateY(-2px);
+}
+
+.btn-inicio:active{
+    transform: translateY(0px);
+}
+
+img.logo_poli{
+    width: 110px;
+    position: absolute;
+    top: 10px;
+    left: 0;
+    transform: translate(-100%, -100%);
+    margin: 4px;
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.35));
+    pointer-events: none;
+}
+
+img.logo_cecyt8{
+    width: 110px;
+    position: absolute;
+    top: 35px;
+    right: 0;
+    transform: translate(100%, -100%);
+    margin: 4px;
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.35));
+    pointer-events: none;
+}
